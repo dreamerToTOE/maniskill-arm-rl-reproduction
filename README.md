@@ -1,6 +1,6 @@
 # ManiSkill Arm RL Reproduction | 机械臂强化学习复现
 
-> Status: **PLANNED / 未开始复现** · Job focus: robotic manipulation + RL · Owner: dreamerToTOE
+本仓库在 ManiSkill 3 仿真中复现机械臂操作的强化学习基线。PickCube 的 PPO 适配实验使用 2,048 个并行环境，3 个随机种子各训练 5,000 万步。训练配置与评估曲线见 [M2 复现报告](docs/M2_FULL_REPRODUCTION_REPORT.md)。
 
 ## Objective / 目标
 以 **ManiSkill 3** 为基座复现机械臂操作任务中的基线强化学习算法，在可控的实验设置下，对比 PPO / SAC 训练性能、样本效率、接触操作稳定性和泛化效果。先完成公开 Baseline，再开展明确标识的个人扩展；严禁将上游结果写成个人实验结果。
